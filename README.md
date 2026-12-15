@@ -11,4 +11,4 @@ personal server or inside my homelab, but for now all contributions can be done 
 
 feel free to fork this code for your own use, all free under the GPL 3.0 license
 
-all documentation can be found under DOCS.md
+all documentation can be found under [DOCS.md](DOCS.md)
